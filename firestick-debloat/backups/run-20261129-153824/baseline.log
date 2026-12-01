@@ -1,0 +1,9 @@
+[15:38:27] Baseline saved to /Users/c22014e/git/firestick-debloat/backups/run-20261129-153824/baseline
+model=AFTSSS
+device=sheldonp
+fireos=Fire OS 7.7.1.7 (PS7717/5746)
+fireos_num=0036408029828
+android=9
+sdk=28
+taken_utc=2026-11-29T10:08:27Z
+packages: 260 total, 259 enabled, 1 disabled

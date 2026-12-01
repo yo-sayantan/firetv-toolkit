@@ -1,0 +1,39 @@
+! AdGuard for Android TV: user rules for Amazon Fire TV ads, tracking and telemetry.
+! Paste into AdGuard → Settings → Filtering → User rules (or import this file).
+! Source: dumbtv extra-hosts.txt (MIT). These are deliberately NOT blocked, so the TV keeps working:
+!   OTA updates (softwareupdates/updates.amazon.com, ota-cloudfront, amzdigital*), Appstore downloads
+!   (distro-download), app push messaging (device-messaging-na), launcher artwork (m.media-amazon,
+!   images-amazon, atv-ext, ktpx, a4k) and YouTube.
+! If Prime Video or the Appstore misbehaves, disable these rules one at a time.
+
+! --- ads ---
+||amazon-adsystem.com^
+||aax.amazon-adsystem.com^
+||aax-us.amazon-adsystem.com^
+||aax-us-east.amazon-adsystem.com^
+||aax-us-west.amazon-adsystem.com^
+||aax-eu.amazon-adsystem.com^
+||aax-fe.amazon-adsystem.com^
+||mads.amazon.com^
+||aan.amazon.com^
+
+! --- metrics / telemetry ---
+||device-metrics-us.amazon.com^
+||device-metrics-us-2.amazon.com^
+||device-metrics-us-ud.amazon.com^
+||metrics.media-amazon.com^
+||det-ta-g7g.amazon.com^
+||det-ta-g7g.integ.amazon.com^
+||todo-ta-g7g.amazon.com^
+||unagi-na.amazon.com^
+||unagi-zaz.amazon.com^
+||fls-na.amazon.com^
+||ceviche.amazon.com^
+||minerva.amazon.com^
+||dcape-na.amazon.com^
+||pindorama.amazon.com^
+||latinum.amazon.com^
+
+! --- remote config / experiments ---
+||arcus.amazon.com^
+||arcus-uswest.amazon.com^

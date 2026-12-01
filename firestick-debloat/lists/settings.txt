@@ -1,0 +1,27 @@
+# namespace  key  value
+# Applied with `adb shell settings put`. The previous value is saved first so restore.sh can put
+# it back (or delete the key if it didn't exist). Amazon-only keys do nothing elsewhere.
+
+# --- speed: faster animations (0.5x). Use 0 for none at all. ---
+global window_animation_scale 0.5
+global transition_animation_scale 0.5
+global animator_duration_scale 0.5
+
+# --- stop autoplaying video/audio on the home screen hero banner ---
+global com.amazon.tv.settings.featured_item_video_enabled 0
+global com.amazon.tv.settings.featured_item_video_volume 0.0
+
+# --- privacy: interest-based ads off, ad tracking limited ---
+secure amz_limit_ad_tracking 1
+secure limit_ad_tracking 1
+secure non_amz_limit_ad_tracking 1
+secure advertisingIdApp:interestBasedAds:value 0
+
+# --- privacy: data monitoring / app & device usage collection off ---
+secure USAGE_METRICS_UPLOAD_ENABLED 0
+secure usage_metrics_marketing_enabled 0
+secure settingsApp:appUsageData:value 0
+secure settingsApp:deviceUsageData:value 0
+
+# --- fewer interruptions ---
+global heads_up_notifications_enabled 0

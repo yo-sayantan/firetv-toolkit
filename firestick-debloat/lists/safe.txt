@@ -1,0 +1,53 @@
+# TIER 1 — SAFE TO DISABLE
+# Ads, watch-tracking, telemetry, tutorials and empty stub apps. Nothing here is a feature
+# you use. Both community lists (dumbtv / projectivy-installer and niftiest) agree on these.
+# Disabled with `pm disable-user --user 0`, never uninstalled. ./restore.sh puts them back.
+# Packages not present on your build are skipped automatically.
+
+# --- ads, promos, shopping ---
+com.amazon.hybridadidservice          # advertising-ID service
+com.amazon.privacypassservice         # ad attribution tokens
+com.amazon.shoptv.client              # shopping rows
+com.amazon.shoptv.firetv.client       # shopping rows
+com.amazon.sneakpeek                  # auto-playing previews on the home screen
+com.amazon.media.recommendations      # "recommended for you" feed
+com.amazon.systemnotices              # promo pop-ups
+com.amazon.tv.website_launcher        # sponsored web tiles
+
+# --- tracking what you watch ---
+com.amazon.tv.acr                     # ACR: fingerprints what is on screen
+com.amazon.hedwig                     # engagement / push tracking
+
+# --- telemetry, logging, crash/perf reporting ---
+com.amazon.tv.fw.metrics
+com.amazon.wirelessmetrics.service
+com.amazon.device.telemetry.emitter
+com.amazon.perfc
+com.amazon.perfcollection
+com.amazon.dp.logger
+com.amazon.neo.minerva.logcat
+com.amazon.ceviche
+com.amazon.tigris
+com.amazon.tv.developer.dataservice
+
+# --- tutorials, demos, release notes ---
+com.amazon.tmm.tutorial
+com.amazon.storm.lightning.tutorial
+com.amazon.tv.releasenotes
+com.amazon.tv.democontent.provider
+
+# --- empty stub apps ---
+com.amazon.dummy.alarmclock
+com.amazon.dummy.calendar
+com.amazon.dummy.contacts
+com.amazon.dummy.gallery
+com.amazon.dummy.music
+com.amazon.dummy.settings
+com.amazon.dummy.soundpicker
+
+# --- unused AOSP leftovers on a TV ---
+com.android.traceur                   # system tracing tool
+com.android.protips                   # home-screen tips widget
+com.android.printspooler              # printing
+com.android.bips                      # built-in print service
+com.android.printservice.recommendation

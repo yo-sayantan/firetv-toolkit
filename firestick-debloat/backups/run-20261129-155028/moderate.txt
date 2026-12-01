@@ -1,0 +1,29 @@
+# TIER 2 — MODERATE (read each line; comment out anything you use)
+# Experiments, notification surfaces and Amazon apps that some people do use.
+# Disabling one of these removes a visible feature, but not one the system needs.
+
+# --- experiments, remote config, upgrade nags ---
+com.amazon.device_remote_config_sync_service   # A/B experiments pushed from Amazon
+com.amazon.tv.easyupgrade                       # "upgrade your device" nags
+com.amazon.ale                                  # analytics/logging agent (community lists flag it)
+com.amazon.katoch                               # analytics agent (community lists flag it)
+com.amazon.connectivitydiag                     # network diagnostics uploader
+com.amazon.client.metrics.api                   # metrics client API
+com.amazon.uxnotification                       # UX notification pop-ups
+com.amazon.tv.notificationcenter                # notification panel (you lose the bell/notifications)
+
+# --- ambient / screensaver ---
+com.amazon.tv.ftvambient                        # Ambient Experience
+com.amazon.ftv.screensaver                      # Amazon photo screensaver (TV falls back to plain sleep)
+
+# --- Amazon apps you may not use ---
+com.amazon.bueller.photos                       # Amazon Photos
+com.amazon.bueller.music                        # Amazon Music
+com.amazon.imdb.tv.android.app                  # Freevee / IMDb TV
+com.amazon.minitv.android.app                   # Amazon miniTV (India)
+com.amazon.gamehub                              # Game hub
+com.amazon.cloud9                               # Silk browser
+com.amazon.tahoe                                # Amazon Kids (FreeTime)
+
+# --- hardware the stick doesn't have ---
+com.android.nfc

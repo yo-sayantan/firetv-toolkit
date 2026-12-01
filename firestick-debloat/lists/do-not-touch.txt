@@ -1,0 +1,56 @@
+# TIER 3 — DO NOT TOUCH
+# debloat.sh refuses to disable anything that matches a line here, even if you add it to a list.
+# Trailing * is a wildcard. Disabling these can leave you with a black screen, a dead remote,
+# no Settings, or a device that can't finish setup after a factory reset.
+
+# home screen, settings, system UI
+com.amazon.tv.launcher
+com.amazon.firehomestarter
+com.amazon.tv.settings*
+com.android.systemui
+com.android.packageinstaller
+com.android.permissioncontroller
+com.android.settings
+
+# OTA updates (Amazon also protects these). Remove from here only if you really mean to block updates.
+com.amazon.device.software.ota*
+
+# input routing, HDMI-CEC, key handling
+com.amazon.tv.inputpreference.service
+com.amazon.tv.routing
+com.amazon.tv.devicecontrol
+com.amazon.tv.devicecontrolsettings
+com.amazon.tv.keypolicymanager
+
+# remote control & Bluetooth pairing  (niftiest's script disables whisperjoin; we don't)
+com.amazon.fireinputdevices
+com.amazon.autopairservice
+com.amazon.device.bluetoothpa
+com.amazon.device.blepa
+com.amazon.whisperjoin.*
+com.amazon.whisperplay.service.install
+
+# out-of-box setup (needed after factory reset)
+com.amazon.tv.oobe
+com.amazon.tv.ooberesource
+
+# app platform: WebView, Appstore + its updater, device messaging, voice core
+com.amazon.webview.chromium
+com.google.android.webview
+com.amazon.venezia
+com.amazon.firebat
+com.amazon.device.messaging
+com.amazon.vizzini
+
+# Live TV / tuner stack (Fire TV Edition TVs & Recast)
+com.amazon.tv.livetv
+com.amazon.franktvinput
+com.amazon.tifobserver
+com.mediatek.*
+
+# accessibility service on Fire OS 7 (per CleanYourTV's tested AFTSSS list). Projectivy's Home override needs it.
+com.amazon.logan
+
+# your replacement launcher and redirect helper
+com.spocky.projengmenu
+io.github.toolicious.homeonfire

@@ -1,0 +1,25 @@
+[15:50:29] LIVE RUN. Backup + log: /Users/c22014e/git/firestick-debloat/backups/run-20261129-155028
+
+[15:50:29] == moderate.txt
+[15:50:30]   disabled com.amazon.device_remote_config_sync_service
+[15:50:30]   disabled com.amazon.tv.easyupgrade
+[15:50:30]   disabled com.amazon.ale
+[15:50:30]   disabled com.amazon.katoch
+[15:50:30]   disabled com.amazon.connectivitydiag
+[15:50:31]   disabled com.amazon.client.metrics.api
+[15:50:31]   disabled com.amazon.uxnotification
+[15:50:31]   disabled com.amazon.tv.notificationcenter
+[15:50:31]   skip     com.amazon.tv.ftvambient  (not installed)
+[15:50:31]   disabled com.amazon.ftv.screensaver
+[15:50:32]   disabled com.amazon.bueller.photos
+[15:50:32]   disabled com.amazon.bueller.music
+[15:50:32]   skip     com.amazon.imdb.tv.android.app  (not installed)
+[15:50:32]   disabled com.amazon.minitv.android.app
+[15:50:32]   disabled com.amazon.gamehub
+[15:50:33]   disabled com.amazon.cloud9
+[15:50:33]   disabled com.amazon.tahoe
+[15:50:33]   skip     com.android.nfc  (already disabled)
+
+[15:50:33] Done: 15 disabled, 3 skipped, 0 failed, 0 refused by guard.
+[15:50:33] Undo everything from this run:  ./restore.sh /Users/c22014e/git/firestick-debloat/backups/run-20261129-155028
+[15:50:33] Reboot recommended:  adb reboot

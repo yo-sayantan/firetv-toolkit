@@ -1,0 +1,16 @@
+package	previous_state
+com.amazon.device_remote_config_sync_service	enabled
+com.amazon.tv.easyupgrade	enabled
+com.amazon.ale	enabled
+com.amazon.katoch	enabled
+com.amazon.connectivitydiag	enabled
+com.amazon.client.metrics.api	enabled
+com.amazon.uxnotification	enabled
+com.amazon.tv.notificationcenter	enabled
+com.amazon.ftv.screensaver	enabled
+com.amazon.bueller.photos	enabled
+com.amazon.bueller.music	enabled
+com.amazon.minitv.android.app	enabled
+com.amazon.gamehub	enabled
+com.amazon.cloud9	enabled
+com.amazon.tahoe	enabled

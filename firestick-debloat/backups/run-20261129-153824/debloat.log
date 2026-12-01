@@ -1,0 +1,60 @@
+[15:38:27] LIVE RUN. Backup + log: /Users/c22014e/git/firestick-debloat/backups/run-20261129-153824
+
+[15:38:27] == safe.txt
+[15:38:27]   disabled com.amazon.hybridadidservice
+[15:38:27]   disabled com.amazon.privacypassservice
+[15:38:27]   disabled com.amazon.shoptv.client
+[15:38:28]   disabled com.amazon.shoptv.firetv.client
+[15:38:28]   disabled com.amazon.sneakpeek
+[15:38:28]   disabled com.amazon.media.recommendations
+[15:38:28]   disabled com.amazon.systemnotices
+[15:38:28]   disabled com.amazon.tv.website_launcher
+[15:38:29]   disabled com.amazon.tv.acr
+[15:38:29]   disabled com.amazon.hedwig
+[15:38:29]   disabled com.amazon.tv.fw.metrics
+[15:38:29]   disabled com.amazon.wirelessmetrics.service
+[15:38:29]   skip     com.amazon.device.telemetry.emitter  (not installed)
+[15:38:29]   disabled com.amazon.perfc
+[15:38:30]   disabled com.amazon.perfcollection
+[15:38:30]   disabled com.amazon.dp.logger
+[15:38:30]   disabled com.amazon.logan
+[15:38:30]   disabled com.amazon.neo.minerva.logcat
+[15:38:30]   disabled com.amazon.ceviche
+[15:38:30]   disabled com.amazon.tigris
+[15:38:31]   disabled com.amazon.tv.developer.dataservice
+[15:38:31]   disabled com.amazon.tmm.tutorial
+[15:38:31]   disabled com.amazon.storm.lightning.tutorial
+[15:38:31]   disabled com.amazon.tv.releasenotes
+[15:38:31]   skip     com.amazon.tv.democontent.provider  (not installed)
+[15:38:31]   disabled com.amazon.dummy.alarmclock
+[15:38:32]   disabled com.amazon.dummy.calendar
+[15:38:32]   disabled com.amazon.dummy.contacts
+[15:38:32]   disabled com.amazon.dummy.gallery
+[15:38:32]   disabled com.amazon.dummy.music
+[15:38:32]   disabled com.amazon.dummy.settings
+[15:38:32]   skip     com.amazon.dummy.soundpicker  (not installed)
+[15:38:33]   disabled com.android.traceur
+[15:38:33]   skip     com.android.protips  (not installed)
+[15:38:33]   disabled com.android.printspooler
+[15:38:33]   skip     com.android.bips  (not installed)
+[15:38:33]   skip     com.android.printservice.recommendation  (not installed)
+
+[15:38:33] == settings (speed + privacy)
+[15:38:33]   set      global window_animation_scale: 1.0 -> 0.5
+[15:38:33]   set      global transition_animation_scale: 1.0 -> 0.5
+[15:38:34]   set      global animator_duration_scale: null -> 0.5
+[15:38:34]   set      global com.amazon.tv.settings.featured_item_video_enabled: 1 -> 0
+[15:38:34]   ok       global com.amazon.tv.settings.featured_item_video_volume = 0.0
+[15:38:35]   set      secure amz_limit_ad_tracking: 0 -> 1
+[15:38:35]   set      secure limit_ad_tracking: 0 -> 1
+[15:38:36]   set      secure non_amz_limit_ad_tracking: 0 -> 1
+[15:38:36]   set      secure advertisingIdApp:interestBasedAds:value: 1 -> 0
+[15:38:36]   set      secure USAGE_METRICS_UPLOAD_ENABLED: 1 -> 0
+[15:38:37]   set      secure usage_metrics_marketing_enabled: 1 -> 0
+[15:38:37]   set      secure settingsApp:appUsageData:value: 1 -> 0
+[15:38:37]   set      secure settingsApp:deviceUsageData:value: 1 -> 0
+[15:38:38]   set      global heads_up_notifications_enabled: 1 -> 0
+
+[15:38:38] Done: 31 disabled, 6 skipped, 0 failed, 0 refused by guard.
+[15:38:38] Undo everything from this run:  ./restore.sh /Users/c22014e/git/firestick-debloat/backups/run-20261129-153824
+[15:38:38] Reboot recommended:  adb reboot

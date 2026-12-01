@@ -1,0 +1,6 @@
+# OPT-IN — UPDATE NAGS  (./debloat.sh --tier ota)
+# Stops the *forced* update prompt. The real OTA engine (com.amazon.device.software.ota*) is
+# protected by Amazon and listed in do-not-touch.txt, so security updates still download.
+# Only use this if an update would break your launcher setup and you accept the security trade-off.
+
+com.amazon.tv.forcedotaupdater.v2
